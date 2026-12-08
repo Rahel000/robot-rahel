@@ -1,0 +1,4 @@
+# Parameter PID motor kiri
+kp: 1.2
+ki: 0.4
+kd: 0.05
